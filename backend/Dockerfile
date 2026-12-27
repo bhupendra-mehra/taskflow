@@ -1,4 +1,4 @@
-FROM php:8.3-cli
+FROM php:8.4-cli
 
 # Install Linux packages & PHP extensions (pdo_pgsql is required to talk to PostgreSQL)
 RUN apt-get update && apt-get install -y \
