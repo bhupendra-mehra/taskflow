@@ -1,0 +1,21 @@
+# Version control & docs
+.git
+.gitignore
+README.md
+
+# Local dependencies (Dockerfile runs `composer install` fresh for Linux)
+vendor/
+node_modules/
+
+# Local secrets & database files (Render injects env vars securely)
+.env
+.env.*
+database/*.sqlite
+
+# Local logs, cache & test artifacts
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+bootstrap/cache/*
+tests/
