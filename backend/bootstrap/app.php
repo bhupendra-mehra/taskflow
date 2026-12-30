@@ -15,6 +15,9 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
+        // Trust reverse-proxy headers (e.g. Render's X-Forwarded-Proto/For) so HTTPS URLs and client IPs resolve accurately.
+        $middleware->trustProxies(at: '*');
+
         $middleware->alias([
             'admin' => EnsureUserIsAdmin::class,
             'admin.headers' => AdminSecurityHeaders::class,
