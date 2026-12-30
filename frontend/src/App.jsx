@@ -10,6 +10,7 @@ import {
 import LoginForm from './components/LoginForm';
 import TaskDashboard from './components/TaskDashboard';
 import './App.css';
+import { Analytics } from '@vercel/analytics/next';
 
 /**
  * Root application shell for TaskFlow.
@@ -129,6 +130,7 @@ function App() {
       ) : (
         <LoginForm onSuccess={handleLoginSuccess} />
       )}
+      <Analytics />
     </main>
   );
 }
