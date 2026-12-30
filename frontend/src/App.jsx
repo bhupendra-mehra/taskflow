@@ -10,7 +10,7 @@ import {
 import LoginForm from './components/LoginForm';
 import TaskDashboard from './components/TaskDashboard';
 import './App.css';
-import { Analytics } from '@vercel/analytics/next';
+import { Analytics } from '@vercel/analytics/react';
 
 /**
  * Root application shell for TaskFlow.
