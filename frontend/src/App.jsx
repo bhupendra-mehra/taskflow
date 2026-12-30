@@ -114,7 +114,7 @@ function App() {
       <header className="app-header">
         <div>
           <h1>TaskFlow</h1>
-          <span className="subtitle">React + Laravel Sanctum</span>
+          <span className="subtitle">Staging Test React + Laravel Sanctum</span>
         </div>
         <span
           className={`health-pill ${healthError ? 'offline' : health?.database === 'connected' ? 'online' : ''}`}
